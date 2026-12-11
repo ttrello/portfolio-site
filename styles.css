@@ -1,0 +1,16 @@
+body {
+  background-color: lightpink:
+  font-family: Ariel, san-serif;
+  padding: 20px
+}
+
+
+p {
+   margin: 10px;
+}
+
+.reverse {
+  background-color: pink;
+  color: white;
+  padding: 5px;
+}
